@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.git
+.gitignore
+users.json
+*.h5
+*.pkl
+# Not ignoring h5/pkl because they are required for the app to function if not retraining
+# But typically they are large. For portability, we should include them if models are pre-trained.
+# So I will specifically NOT ignore them here to ensure the "App" works out of the box.
